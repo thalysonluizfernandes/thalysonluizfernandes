@@ -1,23 +1,13 @@
 <picture>
-  <source media="(max-width: 767px)" srcset="assets/gengar-celular.svg">
-  <img src="assets/gengar.svg" width="100%" alt="Thalyson Luiz Fernandes Rocha, Thales. Estudante de engenharia de software, aprendendo lógica de programação e construindo ideias com o Claude.">
+  <source media="(max-width: 767px)" srcset="assets/ficha-gengar-celular.svg">
+  <img src="assets/ficha-gengar.svg" width="100%" alt="Thalyson Luiz Fernandes Rocha, Thales. Estudante de engenharia de software, aprendendo lógica de programação e construindo ideias com o Claude.">
 </picture>
-
----
-
-<h3 align="center">Onde me encontrar</h3>
-
-<p align="center">
-  <a href="https://t.me/thsetupgamer"><img src="assets/telegram.svg" width="44" alt="Telegram"></a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@thpromocoesgamer"><img src="assets/youtube.svg" width="44" alt="YouTube"></a>&nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@thpromocoesgamer"><img src="assets/tiktok.svg" width="44" alt="TikTok"></a>
-</p>
 
 ---
 
 <h3 align="center">Projetos em órbita</h3>
 
-<p align="center"><img src="assets/orbita.svg" width="80%" alt="Planeta com Claude, Segundo cérebro e TH Promoções Gamer em órbita"></p>
+<p align="center"><img src="assets/galaxia.svg" width="100%" alt="Galáxia espiral com Claude, Segundo cérebro e TH Promoções Gamer em órbita"></p>
 
 **TH Promoções Gamer:** um robô que procura periféricos e peças de PC no AliExpress, compara com o histórico de preço, estima o imposto e publica as ofertas no Telegram. Alguns links de produtos são de afiliado.
 
