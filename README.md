@@ -7,11 +7,11 @@
 
 <h3 align="center">Projetos em órbita</h3>
 
-<p align="center"><img src="assets/galaxia.svg" width="100%" alt="Galáxia espiral com Claude, Segundo cérebro e TH Promoções Gamer em órbita"></p>
+<p align="center"><img src="assets/galaxia.svg" width="100%" alt="Galáxia espiral com Claude, Cerebroo e Tbot em órbita"></p>
 
-**TH Promoções Gamer:** um robô que procura periféricos e peças de PC no AliExpress, compara com o histórico de preço, estima o imposto e publica as ofertas no Telegram. Alguns links de produtos são de afiliado.
+**Tbot:** o robô do canal TH Promoções Gamer. Ele procura periféricos e peças de PC no AliExpress, compara com o histórico de preço, estima o imposto e publica as ofertas no Telegram. Alguns links de produtos são de afiliado.
 
-**Segundo cérebro:** minhas notas de estudo, organizadas pelo Claude Code e vistas no Obsidian como uma galáxia 3D. Feito a partir do [MySecondBrain](https://github.com/IdeaMfa/MySecondBrain).
+**Cerebroo:** meu segundo cérebro, com minhas notas de estudo organizadas pelo Claude Code e vistas no Obsidian como uma galáxia 3D. Feito a partir do [MySecondBrain](https://github.com/IdeaMfa/MySecondBrain).
 
 Ainda estou aprendendo a programar: eu decido o que construir, e o Claude escreve o código.
 
