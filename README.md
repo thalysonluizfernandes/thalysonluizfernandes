@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 767px)" srcset="assets/ficha-celular.svg">
-  <img src="assets/ficha.svg" width="100%" alt="Thalyson Luiz Fernandes Rocha, Thales. Estudante de engenharia de software, aprendendo lógica de programação e construindo ideias com o Claude.">
+  <source media="(max-width: 767px)" srcset="assets/gengar-celular.svg">
+  <img src="assets/gengar.svg" width="100%" alt="Thalyson Luiz Fernandes Rocha, Thales. Estudante de engenharia de software, aprendendo lógica de programação e construindo ideias com o Claude.">
 </picture>
 
 ---
