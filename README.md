@@ -1,33 +1,37 @@
-<p align="center"><img src="assets/banner.webp" width="100%" alt="Arte em ASCII: duas mãos quase se tocando, com o mascote do Claude Code girando entre elas"></p>
+<p align="center"><img src="assets/banner.webp" width="100%" alt="ASCII art: two hands almost touching, with the Claude Code mascot spinning between them"></p>
 
-<h3 align="center">Oi, eu sou o Thales</h3>
+<h3 align="center">Hi, I'm Thales</h3>
 
-<p align="center">Transformo ideias em automações que rodam sozinhas, todos os dias.</p>
+<p align="center">I build automations that run on their own, every single day.</p>
 
 ---
 
-### [Tbot](https://github.com/thalysonluizfernandes/tbot) · robô de ofertas
+### [Tbot](https://github.com/thalysonluizfernandes/tbot) · deal-hunting bot
 
-Acha ofertas gamer, confere se o desconto é real e publica sozinho.
+Finds gaming deals, checks whether the discount is real, and posts them on its own.
 
-**1.100+** ofertas publicadas · **230 mil** preços registrados · **3** vídeos por dia
+**1,100+** deals posted · **230k** prices tracked · **3** videos a day
+
+<p align="center"><img src="assets/tbot-run.webp" width="100%" alt="Terminal showing a Tbot run: four searches, a price history falling from R$ 642 to R$ 304, and one deal posted"></p>
+
+<p align="center"><sub>A real run: 348 products found, 5 kept, 1 posted.</sub></p>
 
 `Python` `SQLite` `Remotion` `React` `TypeScript`
 
-### Cerebroo · meu segundo cérebro
+### Cerebroo · my second brain
 
-Minhas notas de estudo viram uma árvore 3D no Obsidian: cada tema é um galho, cada folha colorida abre um assunto.
+My study notes grow into a 3D tree inside Obsidian. Each branch is a topic, and each colored leaf opens one.
 
-<p align="center"><img src="assets/arvore.webp" width="100%" alt="Árvore de Yggdrasil em traço de gravura, girando, com uma folha colorida para cada tema"></p>
+<p align="center"><img src="assets/tree.webp" width="100%" alt="Yggdrasil tree in an engraving style, slowly spinning, with one colored leaf per topic"></p>
 
-`JavaScript` `WebGL2` `Obsidian` · feito a partir do [MySecondBrain](https://github.com/IdeaMfa/MySecondBrain)
+`JavaScript` `WebGL2` `Obsidian` · built on [MySecondBrain](https://github.com/IdeaMfa/MySecondBrain)
 
 ---
 
-### Problemas que resolvi
+### Problems I've solved
 
-| Problema | Solução |
+| Problem | Solution |
 |---|---|
-| Desconto falso na loja | O robô compara com o histórico antes de chamar de promoção |
-| Queda de energia no meio do envio | Cada envio é anotado antes de sair, para não publicar em dobro |
-| Mapa de notas travando | Árvore em WebGL2 puro, que só desenha quando algo se move |
+| Fake discounts | The bot checks the price history before calling anything a deal |
+| Power cuts in the middle of a post | Every post is logged before it goes out, so it isn't sent twice |
+| A note graph that kept freezing | A tree in pure WebGL2 that only draws when something moves |
